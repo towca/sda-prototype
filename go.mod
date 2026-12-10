@@ -32,7 +32,7 @@ require (
 	k8s.io/api v0.38.0-alpha.0
 	k8s.io/apimachinery v0.38.0-alpha.0
 	k8s.io/apiserver v0.38.0-alpha.0
-	k8s.io/autoscaler/cluster-autoscaler/apis v0.0.0-20260928111432-157f7565d9b6
+	k8s.io/autoscaler/cluster-autoscaler/apis v0.0.0-20261207083917-547204701141
 	k8s.io/client-go v0.38.0-alpha.0
 	k8s.io/cloud-provider v0.38.0-alpha.0
 	k8s.io/cloud-provider-gcp/providers v0.28.2
@@ -221,4 +221,4 @@ replace (
 // We are replacing transitive glog dependency with a klog shim as it's interferes with klog flag initialization logic
 replace github.com/golang/glog => ./modreplaces/glog
 
-replace sigs.k8s.io/cluster-autoscaler => sigs.k8s.io/cluster-autoscaler v0.0.0-k8s.v1.37.0.0.20261208145921-533d029c863b
+replace sigs.k8s.io/cluster-autoscaler => ../core-cluster-autoscaler
