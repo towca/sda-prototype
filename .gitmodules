@@ -1,0 +1,12 @@
+[submodule "submodules/core-cluster-autoscaler"]
+	path = submodules/core-cluster-autoscaler
+	url = git@github.com:towca/sda-prototype.git
+	branch = submodules/core-cluster-autoscaler
+[submodule "submodules/gke-cluster-autoscaler"]
+	path = submodules/gke-cluster-autoscaler
+	url = git@github.com:towca/sda-prototype.git
+	branch = submodules/gke-cluster-autoscaler
+[submodule "submodules/kubernetes"]
+	path = submodules/kubernetes
+	url = git@github.com:towca/sda-prototype.git
+	branch = submodules/kubernetes
